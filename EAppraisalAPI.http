@@ -1,0 +1,6 @@
+@EAppraisalAPI_HostAddress = http://localhost:5038
+
+GET {{EAppraisalAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
